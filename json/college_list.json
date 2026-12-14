@@ -181,7 +181,7 @@
       "socketsPath": "wss://gsarabun.appedr.com/_ws_/"
     },
     {
-      "college_code": "edrtest",
+      "college_code": "edrdemo",
       "school_name_th": "วิทยาลัยตัวอย่าง",
       "school_name_en": "Demo",
       "edr_java_ipaddress": "https://test.appedr.com",
